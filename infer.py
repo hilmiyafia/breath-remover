@@ -7,7 +7,7 @@ import scipy.io.wavfile as wavfile
 from main import Model, load_mel
 
 model = Model()
-state_dict = torch.load(r"lightning_logs\version_0\checkpoints\epoch=999-step=14000.ckpt")["state_dict"]
+state_dict = torch.load(r"lightning_logs\version_0\checkpoints\epoch=199-step=2800.ckpt")["state_dict"]
 state_dict = {k.replace("model.", ""): v for k, v in state_dict.items() if k.startswith("model.")}
 model.load_state_dict(state_dict)
 
